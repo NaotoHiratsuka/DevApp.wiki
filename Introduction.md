@@ -24,7 +24,9 @@ MAC の人はデフォで入ってるから不要。コマンドプロンプト�
 ほどほどのやつを。Android 8.1 (Oreo) あたり。
 
 3. Tools -> ADV Manager を選択して、ADV Manager を開く。
-1. + Create Virtual Device... を選択。 Device は Pixel 2 を選択。（別に他のでもいいけど）
+1. +Create Virtual Device... を選択。 Device は Pixel 2 を選択。（別に他のでもいいけど）
 1. AVD もそのままでいい。 Finish を選択。
+1. 緑色の再生アイコンをクリックすると、エミュレータが起動する。スペックにもよるけど多分結構時間かかる。特に初回起動。
+1. Hello World! と真ん中に表示されるアプリが起動したら成功。
 
 [参考：android 公式 Android Emulator 上でアプリを実行する](https://developer.android.com/studio/run/emulator.html?hl=ja)
