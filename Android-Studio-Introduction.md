@@ -1,4 +1,4 @@
-# 導入
+# Android Studio 導入
 ひとまず全員がAndroid Studio をインストールしてリポジトリを共有するとこまでやりたい。
 ## Android Studio のインストール
 [ここ](https://developer.android.com/studio/install?hl=ja) から最新バージョンをインストールできる。
