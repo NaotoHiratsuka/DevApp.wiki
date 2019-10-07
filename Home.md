@@ -11,4 +11,4 @@ DevApp の Wiki へようこそ！
 [リファレンス](https://kotlinlang.org/docs/reference/)
 
 * Markdown
-[記法](https://www.markdown.jp/what-is-markdown/)
+[概要](https://www.markdown.jp/what-is-markdown/)
