@@ -1,5 +1,5 @@
 # 導入
-ひとまず全員がAndroid Studioをインストールしてリポジトリを共有するとこまでやりたい
+ひとまず全員がAndroid Studio をインストールしてリポジトリを共有するとこまでやりたい
 ## GitHub からAndroid Studio にリポジトリを check out する
 1. Android Studio を起動する
 1. Home 画面から Check out project from Version Control より Git を選択
