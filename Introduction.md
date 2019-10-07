@@ -1,0 +1,3 @@
+# GitHub からAndroid Studio にソースを check out する
+1. Top  -> Check out project from Version Control より Git を選択
+1. URL に https://github.com/NaotoHiratsuka/DevApp.git を指定してClone
