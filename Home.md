@@ -2,7 +2,10 @@
 
 DevApp の Wiki へようこそ！
 
-## 必要なツール、アカウント
+## 参考
 
 * Android Studio
 [最新Version インストール](https://developer.android.com/studio/install?hl=ja)
+
+* Kotlin
+[リファレンス](https://kotlinlang.org/docs/reference/)
