@@ -17,3 +17,14 @@ MAC の人はデフォで入ってるから不要。コマンドプロンプト�
 これで自分の Android Studio 上にこのリポジトリにあるソースを持ってこれる。
 
 ## Android Emulator 上でアプリを動かす
+1. 上のTab Tools -> SDK Manager より SDKマネージャを開く。
+1. Android SDK タブで、いずれかのバージョンのAndroid を選択し Applyを押す。
+
+※あまり新しすぎると対応するAndroid がなさすぎるしかといって古すぎると最新のAPI とか使えなくて不便なので、
+ほどほどのやつを。Android 8.1 (Oreo) あたり。
+
+3. Tools -> ADV Manager を選択して、ADV Manager を開く。
+1. + Create Virtual Device... を選択。 Device は Pixel 2 を選択。（別に他のでもいいけど）
+1. AVD もそのままでいい。 Finish を選択。
+
+[参考：android 公式 Android Emulator 上でアプリを実行する](https://developer.android.com/studio/run/emulator.html?hl=ja)
