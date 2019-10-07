@@ -16,4 +16,4 @@ MAC の人はデフォで入ってるから不要。コマンドプロンプト�
 
 これで自分の Android Studio 上にこのリポジトリにあるソースを持ってこれる。
 
-## Android Studio 上でアプリを動かす
+## Android Emulator 上でアプリを動かす
