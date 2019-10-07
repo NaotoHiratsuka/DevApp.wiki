@@ -1,5 +1,5 @@
 # Android Studio 導入
-ひとまず全員がAndroid Studio をインストールしてリポジトリを共有するとこまでやりたい。
+ひとまず全員が Android Studio をインストールしてリポジトリを共有するとこまでやりたい。
 ## Android Studio のインストール
 [ここ](https://developer.android.com/studio/install?hl=ja) から最新バージョンをインストールできる。
 
@@ -17,7 +17,7 @@ MAC の人はデフォで入ってるから不要。コマンドプロンプト�
 これで自分の Android Studio 上にこのリポジトリにあるソースを持ってこれる。
 
 ## Android Emulator 上でアプリを動かす
-1. 上のTab Tools -> SDK Manager より SDKマネージャを開く。
+1. Android Studio 上部にある Tab Tools -> SDK Manager より SDKマネージャを開く。
 1. Android SDK タブで、いずれかのバージョンのAndroid を選択し Applyを押す。
 
 ※あまり新しすぎると対応するAndroid がなさすぎるしかといって古すぎると最新のAPI とか使えなくて不便なので、
