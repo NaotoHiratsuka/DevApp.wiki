@@ -30,3 +30,9 @@ MAC の人はデフォで入ってるから不要。コマンドプロンプト�
 1. Hello World! と真ん中に表示されるアプリが起動したら成功。ここまでであまりにも重かったら、 Device を小さいやつに変えたり、SDK を昔のバージョンにするのもあり。
 
 [参考：android 公式 Android Emulator 上でアプリを実行する](https://developer.android.com/studio/run/emulator.html?hl=ja)
+
+## 実機で動かす
+基本的には端末側を開発モードにする設定と Android Studio にUSBのドライバを入れれば動く。
+データ転送用じゃなくて充電用のUSBケーブル使っててハマった。
+
+[Androidアプリ開発 Android Studioで開発したアプリを実機でテストする方法【初心者向け】](https://techacademy.jp/magazine/2433)
