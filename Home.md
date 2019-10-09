@@ -20,7 +20,10 @@ Android 開発用の統合開発環境。これがないと始まらない。
 Git の Wiki で採用されている書式。単純かつそれなりに見栄えがいいので、 Git だけでなく多くの Wiki が採用している。
 
 * Firebase
+
 [公式](https://firebase.google.com/?hl=ja)
+
+[本プロジェクトの Firebase Top](https://console.firebase.google.com/project/devapp-70643/overview?hl=ja)
 
 Android 開発をサポートするプラットフォーム。結構機能豊富らしい。
 あんまり調べてないけど認証とかDBとか実装めんどそうなとこらへんを拾ってくれそう。
