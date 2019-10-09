@@ -2,6 +2,8 @@
 
 DevApp の Wiki へようこそ！
 
+ひとまず Cloud FireStore 勉強がてら簡易チャットアプリでも作る予定。
+
 ## 参考
 
 * Android Studio
