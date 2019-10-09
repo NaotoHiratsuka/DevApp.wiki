@@ -9,14 +9,14 @@ Cloud Firestore は Firebase が提供するDB。クラウドなのでサーバ�
 通常 DB を設計する上で欠かせない要素を高水準で満たしてくれるみたい。しかも一定のスペックまで無償。
 Google さんすごい。使うっきゃない。
 
-[公式 概要](https://firebase.google.com/docs/firestore?authuser=4)
+[公式: 概要](https://firebase.google.com/docs/firestore?authuser=4)
 
-[公式 Cloud Firestore を使ってみる](https://firebase.google.com/docs/firestore/quickstart?hl=ja)
+[公式: Cloud Firestore を使ってみる](https://firebase.google.com/docs/firestore/quickstart?hl=ja)
 
-[公式 Cloud Firestore にデータを追加する](https://firebase.google.com/docs/firestore/manage-data/add-data)
+[公式: Cloud Firestore にデータを追加する](https://firebase.google.com/docs/firestore/manage-data/add-data)
 
-[Qiita Cloud Firestore のデータ追加、取得サンプル(Kotlin)](https://qiita.com/KIRIN3qiita/items/4457cede4e530b6f15f4)
+[Qiita: Cloud Firestore のデータ追加、取得サンプル(Kotlin)](https://qiita.com/KIRIN3qiita/items/4457cede4e530b6f15f4)
 
-[Qiita Firebase Cloud Firestoreの使い方](https://qiita.com/subaru44k/items/a88e638333b8d5cc29f2)
+[Qiita: Firebase Cloud Firestoreの使い方](https://qiita.com/subaru44k/items/a88e638333b8d5cc29f2)
 
-[Medium Adding data to Cloud Firestore using Kotlin.](https://medium.com/@winision/adding-data-to-cloud-firestore-using-kotlin-d337d841c643)
+[Medium: Adding data to Cloud Firestore using Kotlin.](https://medium.com/@winision/adding-data-to-cloud-firestore-using-kotlin-d337d841c643)
