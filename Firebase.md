@@ -5,7 +5,7 @@ Firebase は Google が提供するモバイル開発用のプラットフォー
 開発に便利なAPIなども提供してるし、iOS、Android両対応。使うっきゃない。
 
 ## Cloud Firestore
-Cloud Firestore は Firebase が提供するDB。スケーリングとかセキュリティとか通信速度とか
+Cloud Firestore は Firebase が提供するDB。クラウドなのでサーバ立てる必要なし。スケーリングとかセキュリティとか通信速度とか
 通常 DB を設計する上で欠かせない要素を高水準で満たしてくれるみたい。しかも一定のスペックまで無償。
 Google さんすごい。使うっきゃない。
 
