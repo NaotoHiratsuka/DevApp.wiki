@@ -11,4 +11,6 @@ Google さんすごい。使うっきゃない。
 
 [公式 概要](https://firebase.google.com/docs/firestore?authuser=4)
 
-[Cloud Firestore のデータ追加、取得サンプル(Kotlin)](https://qiita.com/KIRIN3qiita/items/4457cede4e530b6f15f4)
+[公式 Cloud Firestore にデータを追加する](https://firebase.google.com/docs/firestore/manage-data/add-data)
+
+[Qiita Cloud Firestore のデータ追加、取得サンプル(Kotlin)](https://qiita.com/KIRIN3qiita/items/4457cede4e530b6f15f4)
