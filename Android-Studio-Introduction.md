@@ -32,7 +32,8 @@ MAC の人はデフォで入ってるから不要。コマンドプロンプト�
 [参考：android 公式 Android Emulator 上でアプリを実行する](https://developer.android.com/studio/run/emulator.html?hl=ja)
 
 ## 実機で動かす
-基本的には端末側を開発モードにする設定と Android Studio にUSBのドライバを入れれば動く。
+基本的には端末側を開発モードにする設定をして Android Studio にUSBのドライバを入れれば動く。
 データ転送用じゃなくて充電用のUSBケーブル使っててハマった。
 詳しいやり方は以下。
+
 [参考：Androidアプリ開発 Android Studioで開発したアプリを実機でテストする方法【初心者向け】](https://techacademy.jp/magazine/2433)
