@@ -20,3 +20,5 @@ Google さんすごい。使うっきゃない。
 [Qiita: Firebase Cloud Firestoreの使い方](https://qiita.com/subaru44k/items/a88e638333b8d5cc29f2)
 
 [Medium: Adding data to Cloud Firestore using Kotlin.](https://medium.com/@winision/adding-data-to-cloud-firestore-using-kotlin-d337d841c643)
+
+[Hatena Blog: kotlinとFirebaseDatabaseつかってAndroidチャットアプリ作った](http://mtzack.hatenablog.com/entry/2017/11/07/222556)
