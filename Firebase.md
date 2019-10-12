@@ -11,6 +11,8 @@ Google さんすごい。使うっきゃない。
 
 [公式: 概要](https://firebase.google.com/docs/firestore?authuser=4)
 
+[公式: Cloud Firestore データモデル](https://firebase.google.com/docs/firestore/data-model?hl=ja)
+
 [公式: Cloud Firestore を使ってみる](https://firebase.google.com/docs/firestore/quickstart?hl=ja)
 
 [公式: Cloud Firestore にデータを追加する](https://firebase.google.com/docs/firestore/manage-data/add-data)
