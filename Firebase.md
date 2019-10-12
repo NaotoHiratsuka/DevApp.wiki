@@ -28,3 +28,7 @@ Google さんすごい。使うっきゃない。
 [Medium: Adding data to Cloud Firestore using Kotlin.](https://medium.com/@winision/adding-data-to-cloud-firestore-using-kotlin-d337d841c643)
 
 [Hatena Blog: kotlinとFirebaseDatabaseつかってAndroidチャットアプリ作った](http://mtzack.hatenablog.com/entry/2017/11/07/222556)
+
+## Firebase Authentication
+
+[Firebase Authenticationの概要](https://www.apps-gcp.com/firebase-authentication/)
