@@ -9,6 +9,9 @@ Cloud Firestore は Firebase が提供するDB。クラウドなのでサーバ�
 通常 DB を設計する上で欠かせない要素を高水準で満たしてくれるみたい。しかも一定のスペックまで無償。
 Google さんすごい。使うっきゃない。
 
+公式のページは全部必読レベルで分かりやすくためになる。しかも日本語だし。
+何をするにもまずは公式。
+
 [公式: 概要](https://firebase.google.com/docs/firestore?authuser=4)
 
 [公式: Cloud Firestore データモデル](https://firebase.google.com/docs/firestore/data-model?hl=ja)
@@ -20,6 +23,9 @@ Google さんすごい。使うっきゃない。
 [公式: Cloud Firestore でデータを取得する](https://firebase.google.com/docs/firestore/query-data/get-data?hl=ja)
 
 [公式: Cloud Firestore でリアルタイム アップデートを入手する](https://firebase.google.com/docs/firestore/query-data/listen?hl=ja)
+
+とはいえ、公式はKotlin + Firestoreだけを想定してるわけではないので、 Kotlinのコードはあんまり詳しく載ってなかったりする。
+ということで、下は非公式ながらためになったサイト。
 
 [Qiita: Cloud Firestore のデータ追加、取得サンプル(Kotlin)](https://qiita.com/KIRIN3qiita/items/4457cede4e530b6f15f4)
 
