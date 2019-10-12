@@ -32,3 +32,7 @@ Google さんすごい。使うっきゃない。
 ## Firebase Authentication
 
 [Firebase Authenticationの概要](https://www.apps-gcp.com/firebase-authentication/)
+
+[Firebase AuthenticationのUI実装](https://firebase.google.com/docs/auth/android/firebaseui?authuser=0)
+
+[Firebase Authenticationのメール認証実装](https://firebase.google.com/docs/auth/android/start?hl=ja)
