@@ -19,6 +19,8 @@ Google さんすごい。使うっきゃない。
 
 [公式: Cloud Firestore でデータを取得する](https://firebase.google.com/docs/firestore/query-data/get-data?hl=ja)
 
+[公式: Cloud Firestore でリアルタイム アップデートを入手する](https://firebase.google.com/docs/firestore/query-data/listen?hl=ja)
+
 [Qiita: Cloud Firestore のデータ追加、取得サンプル(Kotlin)](https://qiita.com/KIRIN3qiita/items/4457cede4e530b6f15f4)
 
 [Qiita: Firebase Cloud Firestoreの使い方](https://qiita.com/subaru44k/items/a88e638333b8d5cc29f2)
