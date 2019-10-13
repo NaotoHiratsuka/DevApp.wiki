@@ -39,6 +39,6 @@ Google さんすごい。使うっきゃない。
 
 [Firebase Authenticationの概要](https://www.apps-gcp.com/firebase-authentication/)
 
-[Firebase AuthenticationのUI実装](https://firebase.google.com/docs/auth/android/firebaseui?authuser=0)
-
-[Firebase Authenticationのメール認証実装](https://firebase.google.com/docs/auth/android/start?hl=ja)
+[0ベースからメール認証部分を実装](https://qiita.com/Natsuki_on_Rails/items/d3b3df974cdfb3c91336)
+書いてあるコードはSDK？のバージョンが古かったりで、色々改修する必要あり。
+ただ0ベースから実装するなら、googleの公式サイトよりわかりやすい。
